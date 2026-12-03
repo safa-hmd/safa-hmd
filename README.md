@@ -1,74 +1,195 @@
-# Hi, I'm Safa Hamdi 
+# Hi, I'm Safa Hamdi 👋
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=false&vCenter=true&width=600&lines=Full-Stack+Developer;Computer+Engineering+Student+%40+ESPRIT;Angular+%7C+Spring+Boot+%7C+FastAPI;AI+%7C+DevOps+%7C+Cloud" />
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&vCenter=true&width=650&lines=Computer+Engineering+Student+%40+ESPRIT;Full-Stack+Software+Developer;AI+%26+Machine+Learning+Enthusiast;Spring+Boot+%7C+Angular+%7C+Python;Exploring+AI+Engineering+%26+Cloud](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&vCenter=true\&width=650\&lines=Computer+Engineering+Student+%40+ESPRIT;Full-Stack+Software+Developer;AI+%26+Machine+Learning+Enthusiast;Spring+Boot+%7C+Angular+%7C+Python;Exploring+AI+Engineering+%26+Cloud)" />
 
-🎓 5th-year Computer Engineering student (Software Engineering) at **ESPRIT**, Tunisia
-💻 Full-stack developer — Angular · Spring Boot · MySQL, with Python/FastAPI for AI microservices
-🤖 Growing focus on integrating AI/ML into full-stack products
-☁️ Learning DevOps: CI/CD, Docker, Azure
+🎓 **5th-year Computer Engineering Student** at [ESPRIT](https://esprit.tn), Tunisia.
 
-<p align="left">
-  <a href="https://safa-hmd.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://linkedin.com/in/safa-hamdi-09332235a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:Safa.Hamdi@esprit.tn"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
-</p>
+💻 Full-Stack Developer interested in building scalable web applications and backend systems.
 
----
+🤖 Interested in **Artificial Intelligence, Machine Learning, NLP, LLMs and Computer Vision**.
 
-## 🚀 Featured Project — HireVision AI
+☁️ Exploring **DevOps, CI/CD, Docker and Cloud technologies**.
 
-An AI-powered recruitment & interview-prep platform: candidates upload a CV, get matched to job offers via semantic similarity, then practice with AI-generated interview questions and receive performance feedback.
+🎯 Looking for a **Final Year Internship (PFE) 2026–2027** in Software Engineering, AI or Full-Stack Development.
 
-- CV parsing & job-offer matching (Sentence Transformers, cosine similarity, Random Forest scoring)
-- AI-generated interview questions + voice/behavior analysis
-- Spring Boot REST backend, Angular front & admin backoffice, Python FastAPI AI microservice
-- Dockerized, CI/CD via GitHub Actions, deployed on Azure Container Apps
-
-**Stack:** `Spring Boot` `Angular` `Python (FastAPI)` `Sentence Transformers` `Random Forest` `Docker` `GitHub Actions` `Azure` `MySQL`
-
-🔗 [Repository](https://github.com/safa-hmd/HireVision-ai) · 🌐 [Live Demo](https://hirevision-frontend.gentlebay-58ff12f9.swedencentral.azurecontainerapps.io/frontoffice/home)
+\<p align="left">
+&#x20; \<a href="[https://safa-hmd.github.io/portfolio/](https://safa-hmd.github.io/portfolio/)">\<img src="[https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>\</a>
+&#x20; \<a href="[https://www.linkedin.com/in/safa-hamdi-09332235a](https://www.linkedin.com/in/safa-hamdi-09332235a)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
+&#x20; \<a href="mailto\:Safa.Hamdi\@esprit.tn">\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
+\</p>
 
 ---
 
-## 🛠️ Tech Stack
+## 🚀 Featured Projects
 
-**Languages:** ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+### 🤖 1. HireVision AI — AI-Powered Recruitment & Interview Coach
 
-**Backend:** ![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Symfony](https://img.shields.io/badge/-Symfony-000000?style=flat-square&logo=symfony&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-REST APIs · Spring Data JPA · Hibernate · Spring Security · Microservices
+An intelligent recruitment and interview preparation platform that helps candidates analyze their profiles, discover relevant job opportunities and improve their interview skills.
 
-**Frontend:** ![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+**Key Features**
 
-**AI / ML:** NLP · Sentence Transformers · Text Embeddings · Cosine Similarity · Random Forest · LLM integration (Groq)
+- CV parsing and information extraction.
+- Semantic matching between candidate profiles and job offers.
+- NLP-based text embeddings and similarity analysis.
+- AI-generated interview questions and personalized feedback.
+- AI microservice integrated with the main backend.
+- Authentication and role-based access management.
 
-**Databases:** ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/-Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+**Technologies**
 
-**DevOps & Cloud:** ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+`Java` `Spring Boot` `Angular` `Python` `FastAPI` `Sentence Transformers` `Groq API` `MySQL` `Docker` `GitHub Actions` `Azure Container Apps`
 
----
-
-## ⭐ Other Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| **StreetLeague** | Amateur sports management: teams, matches, ELO ranking, AI field recommendations | Spring Boot · Angular · MySQL · Azure |
-| **EcoMarket** | E-commerce platform: products, orders, roles, events module | Symfony · PHP · MySQL · Twig |
-| **Gout Naturel** | Food-products platform with client & admin spaces | Spring Boot · Angular · MySQL |
-| **Souk El Fen** | Fictional Tunisian artisanal marketplace, front-end only | HTML · CSS · JS |
+🔗 [GitHub Repository](https://github.com/safa-hmd/HireVision-ai) · [Live Demo](https://hirevision-frontend.gentlebay-58ff12f9.swedencentral.azurecontainerapps.io/frontoffice/home)
 
 ---
 
-## 📊 GitHub Stats
+### 🛰️ 2. GeoChange AI — Satellite Image Change Detection
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=safa-hmd&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://streak-stats.demolab.com/?user=safa-hmd&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+A deep learning project that detects geographical changes between satellite images captured at different dates using a **Siamese U-Net architecture**.
+
+**Key Features**
+
+- Comparison of satellite images captured at different times.
+- Deep learning-based change detection.
+- Pixel-level change mask generation.
+- Visualization of detected geographical changes.
+- Interactive dashboard for exploring detection results.
+
+**Technologies**
+
+`Python` `PyTorch` `Siamese U-Net` `Deep Learning` `Computer Vision` `Streamlit`
+
+🔗 [GitHub Repository](https://github.com/safa-hmd/GeoChange-AI)
 
 ---
 
-## 📫 Contact
+## 💻 Other Projects
 
-🌐 [Portfolio](https://safa-hmd.github.io/portfolio/) · 💼 [LinkedIn](https://linkedin.com/in/safa-hamdi-09332235a) · 📧 [Safa.Hamdi@esprit.tn](mailto:Safa.Hamdi@esprit.tn)
+### ⚽ 3. StreetLeague — Sports Management Platform
 
-⭐ Merci de votre visite !
+A collaborative sports management application for organizing amateur sports activities.
+
+**Key Features**
+
+- Team and player management.
+- Match scheduling and management.
+- ELO-based player ranking system.
+- AI-assisted scheduling module.
+
+**Technologies**
+
+`Java` `Spring Boot` `Angular` `MySQL` `Python` `Flask`
+
+🔗 [GitHub Repository](https://github.com/safa-hmd/Esprit-PIDEV_SE-4SE1-2526-StreetLeague)
+
+---
+
+### 🌱 4. EcoMark — E-commerce Platform
+
+A Symfony-based e-commerce application with multiple user roles and management features.
+
+**Key Features**
+
+- Product and order management.
+- Client, vendor and administrator roles.
+- Authentication and access management.
+- Events and e-commerce management.
+
+**Technologies**
+
+`PHP` `Symfony 7` `MySQL` `Twig`
+
+🔗 [GitHub Repository](https://github.com/safa-hmd/EcoMark)
+
+---
+
+### 🍃 5. Goût Naturel — Food Products Platform
+
+A full-stack web application developed during my internship at Designet Web Agency.
+
+**Key Features**
+
+- Food product catalog and management.
+- Client and administrator interfaces.
+- Authentication and Google login.
+- Backend REST APIs.
+
+**Technologies**
+
+`Java` `Spring Boot` `Angular` `MySQL`
+
+🔗 [GitHub Repository](https://github.com/safa-hmd/Gout_Naturel)
+
+---
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+\<p>
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)"/>
+\</p>
+
+### ⚙️ Backend Development
+
+\<p> \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white](https://img.shields.io/badge/Symfony-000000?style=flat-square\&logo=symfony\&logoColor=white)"/> \</p>
+
+REST APIs · Spring Data JPA · Hibernate · Spring Security · JWT · Microservices
+
+### 🎨 Frontend Development
+
+\<p>
+\<img src="[https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white](https://img.shields.io/badge/Angular-DD0031?style=flat-square\&logo=angular\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)"/>
+\</p>
+
+### 🤖 Artificial Intelligence & Machine Learning
+
+`Python` · `PyTorch` · `Deep Learning` · `Computer Vision` · `NLP` · `Sentence Transformers` · `Text Embeddings` · `Semantic Similarity` · `Siamese U-Net` · `LLM Integration` · `Groq API` · `Hugging Face`
+
+### 🗄️ Databases
+
+\<p>
+\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white](https://img.shields.io/badge/Oracle-F80000?style=flat-square\&logo=oracle\&logoColor=white)"/>
+\</p>
+
+### ☁️ DevOps & Cloud
+
+\<p>
+\<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Azure-0078D4?style=flat-square\&logo=microsoftazure\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)"/>
+\</p>
+
+### 🧪 Tools & Testing
+
+`Git` · `GitHub` · `Postman` · `Maven` · `JUnit` · `Mockito` · `Jasmine`
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=safa-hmd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=safa-hmd\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>   \<img height="165" src="[https://streak-stats.demolab.com/?user=safa-hmd&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=safa-hmd\&theme=tokyonight\&hide_border=true)"/> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=safa-hmd&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=safa-hmd\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
+
+---
+
+## 📫 Let's Connect!
+
+I'm always interested in collaborating on software engineering projects, AI applications and innovative technologies.
+
+\<p align="left">
+&#x20; \<a href="[https://safa-hmd.github.io/portfolio/](https://safa-hmd.github.io/portfolio/)">🌐 Portfolio\</a> ·
+&#x20; \<a href="[https://www.linkedin.com/in/safa-hamdi-09332235a](https://www.linkedin.com/in/safa-hamdi-09332235a)">💼 LinkedIn\</a> ·
+&#x20; \<a href="mailto\:Safa.Hamdi\@esprit.tn">📧 Email\</a>
+\</p>
+
+⭐ Thanks for visiting my profile!
