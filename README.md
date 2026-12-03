@@ -1,15 +1,15 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0A66C2&height=200&section=header&text=Safa%20Hamdi&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Cloud%20Enthusiast&descAlignY=58&descSize=18" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:36BCF7,100:0A66C2&amp;height=200&amp;section=header&amp;text=Safa%20Hamdi&amp;fontColor=ffffff&amp;fontSize=52&amp;fontAlignY=38&amp;desc=Full-Stack%20Developer%20%7C%20AI%20%26%20Cloud%20Enthusiast&amp;descAlignY=58&amp;descSize=18" alt="Header"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student+%40+ESPRIT;Full-Stack+Software+Developer;AI+%26+Machine+Learning;Spring+Boot+%7C+Angular+%7C+Python;Exploring+AI+Engineering+%26+Cloud" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Computer+Engineering+Student+%40+ESPRIT;Full-Stack+Software+Developer;AI+%26+Machine+Learning;Spring+Boot+%7C+Angular+%7C+Python;Exploring+AI+Engineering+%26+Cloud" alt="Typing SVG"/>
 
 <br/><br/>
 
-<a href="https://safa-hmd.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/safa-hamdi-09332235a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:Safa.Hamdi@esprit.tn"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://safa-hmd.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/safa-hamdi-09332235a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:Safa.Hamdi@esprit.tn"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 
 </div>
 
@@ -147,12 +147,12 @@ Full-stack app built during my internship at **Designet Web Agency**.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=safa-hmd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats"/>
-<img height="165" src="https://streak-stats.demolab.com/?user=safa-hmd&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=safa-hmd&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" alt="GitHub Stats"/>
+<img height="165" src="https://streak-stats.demolab.com/?user=safa-hmd&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak"/>
 
 <br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=safa-hmd&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=safa-hmd&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages"/>
 
 </div>
 
@@ -172,6 +172,6 @@ I'm always open to collaborating on software engineering projects, AI applicatio
 
 ⭐ Thanks for visiting my profile!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:36BCF7&height=100&section=footer" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A66C2,100:36BCF7&amp;height=100&amp;section=footer" alt="Footer"/>
 
 </div>
