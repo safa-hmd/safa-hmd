@@ -1,7 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="./assets/header.svg" alt="Safa Hamdi" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1000&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Computer+Engineering+Student+%40+ESPRIT;Full-Stack+Software+Developer;AI+%26+Machine+Learning;Spring+Boot+%7C+Angular+%7C+Python;Exploring+AI+Engineering+%26+Cloud" alt="Typing SVG"/>
 
@@ -171,5 +170,7 @@ I'm always open to collaborating on software engineering projects, AI applicatio
 <br/><br/>
 
 ⭐ Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A66C2,100:36BCF7&amp;height=100&amp;section=footer" alt="Footer"/>
 
 </div>
