@@ -1,8 +1,10 @@
 # Hi, I'm Safa Hamdi 👋
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&vCenter=true&width=650&lines=Computer+Engineering+Student+%40+ESPRIT;Full-Stack+Software+Developer;AI+%26+Machine+Learning+Enthusiast;Spring+Boot+%7C+Angular+%7C+Python;Exploring+AI+Engineering+%26+Cloud](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&vCenter=true\&width=650\&lines=Computer+Engineering+Student+%40+ESPRIT;Full-Stack+Software+Developer;AI+%26+Machine+Learning+Enthusiast;Spring+Boot+%7C+Angular+%7C+Python;Exploring+AI+Engineering+%26+Cloud)" />
+\<p align="left">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&vCenter=true&width=650&lines=Computer+Engineering+Student+%40+ESPRIT;Full-Stack+Software+Developer;AI+%26+Machine+Learning;Spring+Boot+%7C+Angular+%7C+Python;Exploring+AI+Engineering+%26+Cloud](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&vCenter=true\&width=650\&lines=Computer+Engineering+Student+%40+ESPRIT;Full-Stack+Software+Developer;AI+%26+Machine+Learning;Spring+Boot+%7C+Angular+%7C+Python;Exploring+AI+Engineering+%26+Cloud)" alt="Typing SVG" />
+\</p>
 
-🎓 **5th-year Computer Engineering Student** at [ESPRIT](https://esprit.tn), Tunisia.
+🎓 **5th-year Computer Engineering Student** at [ESPRIT](https://esprit.tn/), Tunisia.
 
 💻 Full-Stack Developer interested in building scalable web applications and backend systems.
 
@@ -13,9 +15,15 @@
 🎯 Looking for a **Final Year Internship (PFE) 2026–2027** in Software Engineering, AI or Full-Stack Development.
 
 \<p align="left">
-&#x20; \<a href="[https://safa-hmd.github.io/portfolio/](https://safa-hmd.github.io/portfolio/)">\<img src="[https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>\</a>
-&#x20; \<a href="[https://www.linkedin.com/in/safa-hamdi-09332235a](https://www.linkedin.com/in/safa-hamdi-09332235a)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
-&#x20; \<a href="mailto\:Safa.Hamdi\@esprit.tn">\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
+&#x20; \<a href="[https://safa-hmd.github.io/portfolio/](https://safa-hmd.github.io/portfolio/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-36BCF7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/safa-hamdi-09332235a](https://www.linkedin.com/in/safa-hamdi-09332235a)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:Safa.Hamdi\@esprit.tn">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
 \</p>
 
 ---
@@ -127,25 +135,29 @@ A full-stack web application developed during my internship at Designet Web Agen
 ### 💻 Programming Languages
 
 \<p>
-\<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" alt="Java"/>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python"/>
+&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" alt="TypeScript"/>
+&#x20; \<img src="[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)" alt="PHP"/>
+&#x20; \<img src="[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=flat-square\&logo=c\&logoColor=black)" alt="C"/>
 \</p>
 
 ### ⚙️ Backend Development
 
-\<p> \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white](https://img.shields.io/badge/Symfony-000000?style=flat-square\&logo=symfony\&logoColor=white)"/> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)" alt="Spring Boot"/>
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" alt="FastAPI"/>
+&#x20; \<img src="[https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white](https://img.shields.io/badge/Symfony-000000?style=flat-square\&logo=symfony\&logoColor=white)" alt="Symfony"/>
+\</p>
 
 REST APIs · Spring Data JPA · Hibernate · Spring Security · JWT · Microservices
 
 ### 🎨 Frontend Development
 
 \<p>
-\<img src="[https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white](https://img.shields.io/badge/Angular-DD0031?style=flat-square\&logo=angular\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white](https://img.shields.io/badge/Angular-DD0031?style=flat-square\&logo=angular\&logoColor=white)" alt="Angular"/>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" alt="HTML5"/>
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" alt="CSS3"/>
 \</p>
 
 ### 🤖 Artificial Intelligence & Machine Learning
@@ -155,17 +167,17 @@ REST APIs · Spring Data JPA · Hibernate · Spring Security · JWT · Microserv
 ### 🗄️ Databases
 
 \<p>
-\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white](https://img.shields.io/badge/Oracle-F80000?style=flat-square\&logo=oracle\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)" alt="MySQL"/>
+&#x20; \<img src="[https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white](https://img.shields.io/badge/Oracle-F80000?style=flat-square\&logo=oracle\&logoColor=white)" alt="Oracle"/>
 \</p>
 
 ### ☁️ DevOps & Cloud
 
 \<p>
-\<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Azure-0078D4?style=flat-square\&logo=microsoftazure\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)" alt="GitHub Actions"/>
+&#x20; \<img src="[https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Azure-0078D4?style=flat-square\&logo=microsoftazure\&logoColor=white)" alt="Azure"/>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git"/>
 \</p>
 
 ### 🧪 Tools & Testing
@@ -176,9 +188,9 @@ REST APIs · Spring Data JPA · Hibernate · Spring Security · JWT · Microserv
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=safa-hmd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=safa-hmd\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>   \<img height="165" src="[https://streak-stats.demolab.com/?user=safa-hmd&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=safa-hmd\&theme=tokyonight\&hide_border=true)"/> \</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=safa-hmd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=safa-hmd\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats"/>   \<img height="165" src="[https://streak-stats.demolab.com/?user=safa-hmd&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=safa-hmd\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/> \</p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=safa-hmd&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=safa-hmd\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=safa-hmd&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=safa-hmd\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/> \</p>
 
 ---
 
